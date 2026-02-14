@@ -19,4 +19,6 @@ pnpm-debug.log*
 
 # macOS-specific files
 .DS_Store
+.scratch/
 .vercel
+.env*.local
